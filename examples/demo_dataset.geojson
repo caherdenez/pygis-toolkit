@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic_logistics_locations",
+  "crs": {"type": "name", "properties": {"name": "urn:ogc:def:crs:OGC:1.3:CRS84"}},
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"location_id": "WH-001", "location_type": "warehouse"},
+      "geometry": {"type": "Point", "coordinates": [-74.0721, 4.7110]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"location_id": "CL-001", "location_type": "customer"},
+      "geometry": {"type": "Point", "coordinates": [-74.0837, 4.6533]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"location_id": "CL-002", "location_type": "customer"},
+      "geometry": {"type": "Point", "coordinates": [-74.0837, 4.6533]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"location_id": "CL-003", "location_type": "customer"},
+      "geometry": null
+    }
+  ]
+}

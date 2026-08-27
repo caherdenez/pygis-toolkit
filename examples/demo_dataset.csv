@@ -1,0 +1,6 @@
+location_id,location_type,name,lat,lon
+WH-001,warehouse,North Hub,4.7110,-74.0721
+CL-001,customer,Customer Alpha,4.6533,-74.0837
+CL-002,customer,Customer Beta,4.6533,-74.0837
+CL-003,customer,Customer Gamma,95.0000,-74.1000
+CL-004,customer,Customer Delta,not_available,-74.1200

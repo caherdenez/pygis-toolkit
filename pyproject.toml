@@ -1,14 +1,27 @@
 [project]
 name = "pygis-toolkit"
 version = "0.1.0"
-description = "Add your description here"
+description = "Validation and reporting pipeline for geospatial files"
 readme = "README.md"
 authors = [
-    { name = "Cesar Augusto", email = "caherdenez@gmail.com" }
+    { name = "César Augusto Herdenez", email = "hello@cesarh.co" }
 ]
-requires-python = ">=3.14"
-dependencies = []
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "geopandas>=1.1.4",
+    "openpyxl>=3.1.5",
+    "pandas>=3.0.5",
+    "pyproj>=3.7.2",
+    "shapely>=2.1.2",
+]
 
 [build-system]
 requires = ["uv_build>=0.9.28,<0.10.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "pytest-cov>=7.1.0",
+]
